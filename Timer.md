@@ -7,24 +7,25 @@
 * 스케쥴링이 목적인 Timer class 와 태스크를 감싸는데 사용하는 TimerTask 클래스가 있는데 TimerTask 안에는 실행을 위한 run() 메소드가 있다. 
 * Timer 인스턴스는 여러가지 테스크를 실행할수 있으며 thread-safe 하다.
 * Timer 생성자가 불리워지면 , 하나의 쓰레드를 생성하고 이것은 태스크를 스케쥴링하기위해 사용된다.
+`
+public class Task2 {
+	public static void main(String[] args) {
 
-`public class Task2 {`
-	`public static void main(String[] args) {`
+		TimerTask task = new TimerTask() {
+		    @Override
+		    public void run() {
+			System.out.println("Hello !!!");
+		    }
+		};
 
-		`TimerTask task = new TimerTask() {`
-		    `@Override`
-		    `public void run() {`
-			`System.out.println("Hello !!!");`
-		    `}`
-		`};`
-
-		`Timer timer = new Timer();`
-		`long delay = 0;`
-		`long inteval = 1 * 1000;`
+		Timer timer = new Timer();
+		long delay = 0;
+		long inteval = 1 * 1000;
 		
-		`timer.scheduleAtFixedRate(task, delay, inteval);`
-	`}`
-`}`
+		timer.scheduleAtFixedRate(task, delay, inteval);
+	}
+}
+`
 // JDK 1.3 
 
 
@@ -38,20 +39,20 @@
 * 보다 정확한 타임 인터벌 의 태스크 수행 
 
  ScheduledExecutorService#scheduleAtFixedRate 를 사용하였다.
+`
+public class Task3 {
 
-`public class Task3 {`
-
-	`public static void main(String[] args) {`
-		`Runnable runnable = new Runnable() {`
-			`public void run() {`
-				`System.out.println("Hello !!");`
-			`}`
-		`};`
-		`ScheduledExecutorService service = Executors.newSingleThreadScheduledExecutor();`
-		`service.scheduleAtFixedRate(runnable, 0, 1, TimeUnit.SECONDS);`
-	`}`
-`}`
-
+	public static void main(String[] args) {
+		Runnable runnable = new Runnable() {
+			public void run() {
+				System.out.println("Hello !!");
+			}
+		};
+		ScheduledExecutorService service = Executors.newSingleThreadScheduledExecutor();
+		service.scheduleAtFixedRate(runnable, 0, 1, TimeUnit.SECONDS);
+	}
+}
+`
 # scheduleAtFixedRate()   /   scheduleWithFixedDelay()의   차이
 
 service.scheduleAtFixedRate(runnable, 0, 30, TimeUnit.SECONDS);
