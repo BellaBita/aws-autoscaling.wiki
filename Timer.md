@@ -8,7 +8,8 @@
 * Timer 인스턴스는 여러가지 테스크를 실행할수 있으며 thread-safe 하다.
 * Timer 생성자가 불리워지면 , 하나의 쓰레드를 생성하고 이것은 태스크를 스케쥴링하기위해 사용된다.
 
-``
+`
+
 public class Task2 {
 	public static void main(String[] args) {
 
@@ -26,6 +27,7 @@ public class Task2 {
 		timer.scheduleAtFixedRate(task, delay, inteval);
 	}
 }
+
 `
 // JDK 1.3 
 
@@ -41,6 +43,7 @@ public class Task2 {
 
  ScheduledExecutorService#scheduleAtFixedRate 를 사용하였다.
 `
+
 public class Task3 {
 
 	public static void main(String[] args) {
@@ -53,6 +56,7 @@ public class Task3 {
 		service.scheduleAtFixedRate(runnable, 0, 1, TimeUnit.SECONDS);
 	}
 }
+
 `
 # scheduleAtFixedRate()   /   scheduleWithFixedDelay()의   차이
 
