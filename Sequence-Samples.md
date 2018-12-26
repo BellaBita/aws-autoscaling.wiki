@@ -14,9 +14,14 @@ https://www.slideshare.net/Byungwook/1-61487378
 * Fault Tolerance 
   * Job 상호간 간섭을 배제한다. 
 
-* UML
+* UML Class Diagram
   * http://raisonde.tistory.com/entry/UML-Class-Diagram%EC%9D%98-%EA%B5%AC%EC%84%B1%EA%B3%BC-%EC%98%88%EC%A0%9C
+  * http://chanlee.tistory.com/entry/uml-practice-class
 
 * https://github.com/jmrozanec/cron-utils-examples/blob/master/src/main/java/com/cronutils/example/CronUtilsExamples.java
 
 * http://cron-parser.com/
+
+* IJobDescriptor
+  * +isStartedAt(long passedTime, long schedulerStartTime)
+  * +getRunningInstanceCount(long passedTime, long schedulerStartTime)
