@@ -13,3 +13,10 @@ https://www.slideshare.net/Byungwook/1-61487378
   * crontab 지정을 통해 주기적 실행이 되도록 한다. 
 * Fault Tolerance 
   * Job 상호간 간섭을 배제한다. 
+
+* UML
+  * http://raisonde.tistory.com/entry/UML-Class-Diagram%EC%9D%98-%EA%B5%AC%EC%84%B1%EA%B3%BC-%EC%98%88%EC%A0%9C
+
+* https://github.com/jmrozanec/cron-utils-examples/blob/master/src/main/java/com/cronutils/example/CronUtilsExamples.java
+
+* http://cron-parser.com/
